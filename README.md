@@ -32,11 +32,11 @@ Tốc độ tải trang là một yếu tố xếp hạng cốt lõi và mang t�
 * Nếu thời gian phản hồi từ server quá lâu do truy vấn database chậm hoặc mã nguồn xử lý cồng kềnh, các con bot này sẽ bị kẹt chờ đợi. Hậu quả: Thay vì quét được 100 trang trong 1 phút, bot chỉ quét được 10 trang rồi rời đi. Các nội dung, sản phẩm mới của bạn sẽ mất rất nhiều thời gian để được Index (lập chỉ mục) hoặc không bao giờ xuất hiện trên thanh tìm kiếm.
 
 **3. Vi phạm các bộ tiêu chuẩn đo lường thuật toán**
-Các Search Engine lớn đều đã lượng hóa tốc độ thành các bộ chỉ số bắt buộc:
+* Các Search Engine lớn đều đã lượng hóa tốc độ thành các bộ chỉ số bắt buộc:
 * **Google với Core Web Vitals:** Google chính thức sử dụng bộ chỉ số này làm yếu tố xếp hạng. Họ đo lường khắt khe thời gian hiển thị phần tử lớn nhất (LCP), độ trễ khi người dùng tương tác với các nút bấm (INP) và sự ổn định của bố cục (CLS). Rớt các chỉ số này đồng nghĩa với việc mất lợi thế cạnh tranh.
 * **Bing Webmaster Guidelines:** Công cụ tìm kiếm của Microsoft cũng tuyên bố rõ tốc độ tải trang (Page Load Speed) tác động trực tiếp đến thứ hạng và cung cấp các công cụ phân tích hiệu suất tương tự.
 * **Thuật toán của các thị trường khác:** Baidu (Trung Quốc) có thuật toán "Tia chớp" ưu tiên tuyệt đối cho các trang web tải nhanh trên di động. Yandex (Nga) cũng coi tốc độ phản hồi máy chủ là điểm then chốt.
-**Tóm lại:** Tốc độ tải trang không phải là một điểm cộng tự chọn, mà là bước lọc cơ bản. Một trang web tải chậm sẽ chặn đứng luồng làm việc của các con bot thu thập dữ liệu, đồng thời đuổi khách hàng đi trước khi họ kịp nhìn thấy bất kỳ nội dung hay giao diện nào mà bạn đã cất công xây dựng.
+* **Tóm lại:** Tốc độ tải trang không phải là một điểm cộng tự chọn, mà là bước lọc cơ bản. Một trang web tải chậm sẽ chặn đứng luồng làm việc của các con bot thu thập dữ liệu, đồng thời đuổi khách hàng đi trước khi họ kịp nhìn thấy bất kỳ nội dung hay giao diện nào mà bạn đã cất công xây dựng.
 
 ---
 
